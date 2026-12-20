@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ttf binary
+*.wasm binary
+*.png binary
+*.pdf binary
+# Preserve upstream notices byte for byte.
+THIRD_PARTY_NOTICES.txt -text
+internal/engine/**/*.txt -text

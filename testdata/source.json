@@ -1,0 +1,69 @@
+{
+  "package": "fullbleed@0.13.0",
+  "url": "https://registry.npmjs.org/fullbleed/-/fullbleed-0.13.0.tgz",
+  "sha256": "a1fc8dfa39ff5f55a42d2fe8dc4ceda7d835c60a941ad44c1660aea2c452136f",
+  "source": "https://github.com/fullbleed-engine/fullbleed-node/tree/0a40466ea4c6e70d37fcbfff58446ccbe71c8498",
+  "engine": "2.5.51",
+  "files": {
+    "LICENSE": {
+      "source": "LICENSE",
+      "sha256": "36a2115938f6e68cf0d87eccff7a6a3e57c17017e909cbd640d51aff1fa0c5a9"
+    },
+    "internal/engine/fonts/BebasNeue-OFL.txt": {
+      "source": "assets/fonts/BebasNeue-OFL.txt",
+      "sha256": "72082f6cb4d04be2ecf7cc7d9e1e7d73787f0af8a5a278a47cade70c16b78341"
+    },
+    "internal/engine/fonts/BebasNeue-Regular.ttf": {
+      "source": "assets/fonts/BebasNeue-Regular.ttf",
+      "sha256": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73"
+    },
+    "internal/engine/fonts/DMSerifDisplay-Italic.ttf": {
+      "source": "assets/fonts/DMSerifDisplay-Italic.ttf",
+      "sha256": "df74c0ac387baeaeb0fe4f2324e1668e6a3ed8c09cd9796fe162c71753e19e45"
+    },
+    "internal/engine/fonts/DMSerifDisplay-OFL.txt": {
+      "source": "assets/fonts/DMSerifDisplay-OFL.txt",
+      "sha256": "aa49c876a28d8c0b0a3027d6c25b9c607eee8c0fb96165011d42a6ace1408fe1"
+    },
+    "internal/engine/fonts/DMSerifDisplay-Regular.ttf": {
+      "source": "assets/fonts/DMSerifDisplay-Regular.ttf",
+      "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616"
+    },
+    "internal/engine/fonts/Inter-OFL.txt": {
+      "source": "assets/fonts/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    "internal/engine/fonts/Inter-Variable.ttf": {
+      "source": "assets/fonts/Inter-Variable.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+    },
+    "THIRD_PARTY_NOTICES.txt": {
+      "source": "dist/THIRD_PARTY_NOTICES.txt",
+      "sha256": "f197ab8e4baa341a0d3f70f5bfce266eeb43f1fa4b05e8af875c3299d3c8309d"
+    },
+    "internal/engine/engine.wasm": {
+      "source": "dist/engine.wasm",
+      "sha256": "be9031ffa038841e0a11283549940d3c75a396bb1795d6bee6c53aa1343bef8b"
+    },
+    "internal/engine/preview-font-notices/LICENSE-Liberation.txt": {
+      "source": "dist/preview-font-notices/LICENSE-Liberation.txt",
+      "sha256": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b"
+    },
+    "internal/engine/preview-font-notices/LICENSE-NotoSans.txt": {
+      "source": "dist/preview-font-notices/LICENSE-NotoSans.txt",
+      "sha256": "f8a660d97cc1640e808490fdbb7f1c2b27ba7936146850a59e76ef4075ede435"
+    },
+    "internal/engine/preview-font-notices/LICENSE-NotoSansMath.txt": {
+      "source": "dist/preview-font-notices/LICENSE-NotoSansMath.txt",
+      "sha256": "0137f89fc92efb9a91c696149c5fb788fcc8966e851ee4a7e8c4b0ed977ba4c9"
+    },
+    "internal/engine/preview-font-notices/LICENSE-NotoSansSymbols.txt": {
+      "source": "dist/preview-font-notices/LICENSE-NotoSansSymbols.txt",
+      "sha256": "8af1a4c296c9e133183283ae2cc44163485498d2c9b654db7207401832a65e01"
+    },
+    "internal/engine/preview-font-notices/LICENSE-NotoSansSymbols2.txt": {
+      "source": "dist/preview-font-notices/LICENSE-NotoSansSymbols2.txt",
+      "sha256": "2ff0138bb7c3790336e62cbfa2447fff8f85e75fa715eafce2d14ae6685bf164"
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "hello": {
+    "pdf": "18a89c0712c51b2aabcc287e0279e07ec117932d76172fe9842f92f47c9c55b1",
+    "previews": [],
+    "pages": 1,
+    "missing": 0
+  },
+  "invoice": {
+    "pdf": "3078d155f30536f5ad721f7be3c241cd78661ae41249131fc0fd65f37f23e408",
+    "previews": [
+      "72420749ccc3deaa8025daf7baffcdf79be716b6e8e93ed605effebed01e86c7"
+    ],
+    "pages": 1,
+    "missing": 0
+  },
+  "receipt": {
+    "pdf": "1910a31eb037681e9b6738cfc396f92bb49c306716cd6239355c6643eeb24936",
+    "previews": [
+      "22d98ef18cbec9efb7f5a0ab71ef45ba638ce2eaad6b9b3f6ff315a81103739c"
+    ],
+    "pages": 1,
+    "missing": 0
+  },
+  "styled": {
+    "pdf": "51c83dca57c53fd52d9f9156d8d7aafcad76013fec87df1a940fa78f1565657e",
+    "previews": [
+      "15671d775c13a882a4f85801cfebea6cf31ee9c7c6ff41dc8b86ca676dbdd174"
+    ],
+    "pages": 1,
+    "missing": 0
+  },
+  "fixed": {
+    "pdf": "2a84917ade1162588384af59c21fbe186eaa78bc93c78bb155e788990e51e43d",
+    "previews": [
+      "589e0391bfb9d87ae6f908cfe58baa80b798b40ba7bf0661e022315dce51eb7e",
+      "c2ea295b3cc9e8e4da866327fc65631e3852363c1e4e7c261d8c887b210f5131"
+    ],
+    "pages": 2,
+    "missing": 0,
+    "records": [
+      {
+        "missingGlyphs": [],
+        "pageCount": 1,
+        "pageOffset": 0,
+        "recordIndex": 0
+      },
+      {
+        "missingGlyphs": [],
+        "pageCount": 1,
+        "pageOffset": 1,
+        "recordIndex": 1
+      }
+    ]
+  },
+  "reflow": {
+    "pdf": "cd96e19f88382bf1562da71f63fb54f12d89d43f9a6fabe84bfd4b7b3f0ec04a",
+    "previews": [
+      "e74173ba34f274f356a3ef891473ce55e5d9a81c0d0ae6150761212ac75de15a",
+      "5b3c1a7b617d186d90931d65240814a3f51075b746d52ae9d0b54e41f6083e01",
+      "fd69d7c9cc405af6b820ddbf6c88e856a7dd8bcff62669989e4e721879187ec4",
+      "48ff8221afc9984a89ae3d07548358b32087dffe11a0f57c40ee5bac70626b39"
+    ],
+    "pages": 4,
+    "missing": 0,
+    "records": [
+      {
+        "missingGlyphs": [],
+        "pageCount": 1,
+        "pageOffset": 0,
+        "recordIndex": 0
+      },
+      {
+        "missingGlyphs": [],
+        "pageCount": 3,
+        "pageOffset": 1,
+        "recordIndex": 1
+      }
+    ]
+  },
+  "missing": {
+    "pdf": "7742ef58a2badbda5a78fe079c8823c15beff25b6cea8e808da034ae3e261dc8",
+    "previews": [],
+    "pages": 2,
+    "missing": 1,
+    "records": [
+      {
+        "missingGlyphs": [
+          {
+            "char": "􏿿",
+            "codepoint": 1114111,
+            "count": 1,
+            "fontsTried": [
+              "Inter"
+            ]
+          }
+        ],
+        "pageCount": 1,
+        "pageOffset": 0,
+        "recordIndex": 0
+      },
+      {
+        "missingGlyphs": [
+          {
+            "char": "􏿿",
+            "codepoint": 1114111,
+            "count": 3,
+            "fontsTried": [
+              "Inter"
+            ]
+          }
+        ],
+        "pageCount": 1,
+        "pageOffset": 1,
+        "recordIndex": 1
+      }
+    ]
+  },
+  "pageLimit": {
+    "error": "PAGE_LIMIT"
+  },
+  "missingRejected": {
+    "error": "MISSING_GLYPHS"
+  },
+  "bindingsRejected": {
+    "error": "INVALID_BINDINGS"
+  }
+}

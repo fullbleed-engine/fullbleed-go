@@ -1,0 +1,97 @@
+{
+  "hello": {
+    "html": "<h1>Hello</h1>"
+  },
+  "receipt": {
+    "html": "<article id=\"order\"><small>FERN PRESS / PAID</small><h1>Order 1042</h1><p>Field journal \u00b7 $42.00</p></article>",
+    "css": "@page {size:105mm 52mm;margin:0} #order {box-sizing:border-box;height:52mm;padding:8mm 9mm;color:#173d32;background:#f9f4e8;border-left:4mm solid #ce4925} #order small {color:#ad3b1c;font:bold 9pt Inter;letter-spacing:1.2pt} #order h1 {font:30pt \"DM Serif Display\";margin:3mm 0 4mm} #order p {border-top:1pt solid;padding-top:3mm;font-size:13pt}",
+    "previewDpi": 96
+  },
+  "styled": {
+    "html": "<main><img src=\"assets/company/mark.png\"><h1>Caf\u00e9 &amp; Co.</h1><p>Gda\u0144sk \u2022 Z\u00fcrich \u2022 \u00a338</p></main>",
+    "css": "@page{size:240pt 120pt;margin:10pt} @font-face{font-family:Brand;src:url(\"Brand.ttf\")} h1,p{font-family:Brand;margin:4pt} img{height:26pt;width:26pt}",
+    "font": "Brand.ttf",
+    "assets": {
+      "company/mark.png": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAk0lEQVR4nLXW2wnAIBBEUUsJ1pKQzlNXEhBEWdd9zMB8n/s7pd6nsuc6MvuEQtW1AERfBlC6HADqQgCrzwG4PgQYeg+Q9Bbg6X+AqmcDWz0VsOjxgFEPBux6JODS3QGv7gsEdEcgplsDYd0UyOj7QFLfBPK6FoDoywBKlwNAXQhg9TkA14cAQ+8Bkt4CPL3q7xqyF6pjjTxKcuJOAAAAAElFTkSuQmCC"
+    },
+    "defaultStyles": false,
+    "previewDpi": 96
+  },
+  "fixed": {
+    "html": "<h1>Account {{account}}</h1><p>{{message}}</p><p>END {{account}}</p>",
+    "css": "@page {size:220pt 160pt; margin:16pt} body {font:10pt Inter;line-height:12pt} h1 {font-size:14pt;margin:0 0 6pt} p {margin:6pt 0}",
+    "records": [
+      {
+        "account": "1042",
+        "message": "Active."
+      },
+      {
+        "account": "1043",
+        "message": "Review scheduled."
+      }
+    ],
+    "layout": "fixed",
+    "previewDpi": 72
+  },
+  "reflow": {
+    "html": "<h1>Account {{account}}</h1><p>{{message}}</p><p>END {{account}}</p>",
+    "css": "@page {size:220pt 160pt; margin:16pt} body {font:10pt Inter;line-height:12pt} h1 {font-size:14pt;margin:0 0 6pt} p {margin:6pt 0}",
+    "records": [
+      {
+        "account": "1042",
+        "message": "Active."
+      },
+      {
+        "account": "1043",
+        "message": "The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. The longer notice continues. "
+      }
+    ],
+    "layout": "reflow",
+    "previewDpi": 72
+  },
+  "missing": {
+    "html": "<h1>Account {{account}}</h1><p>{{message}}</p><p>END {{account}}</p>",
+    "css": "@page {size:220pt 160pt; margin:16pt} body {font:10pt Inter;line-height:12pt} h1 {font-size:14pt;margin:0 0 6pt} p {margin:6pt 0}",
+    "records": [
+      {
+        "account": "1042",
+        "message": "\udbff\udfff"
+      },
+      {
+        "account": "1043",
+        "message": "\udbff\udfff\udbff\udfff\udbff\udfff"
+      }
+    ],
+    "layout": "reflow",
+    "allowMissingGlyphs": true
+  },
+  "pageLimit": {
+    "html": "<h1>Account {{account}}</h1><p>{{message}}</p><p>END {{account}}</p>",
+    "css": "@page {size:220pt 160pt; margin:16pt} body {font:10pt Inter;line-height:12pt} h1 {font-size:14pt;margin:0 0 6pt} p {margin:6pt 0}",
+    "records": [
+      {
+        "account": "1042",
+        "message": "Active."
+      },
+      {
+        "account": "1043",
+        "message": "Review scheduled."
+      }
+    ],
+    "layout": "fixed",
+    "maxPages": 1
+  },
+  "missingRejected": {
+    "html": "<h1>\udbff\udfff</h1>"
+  },
+  "bindingsRejected": {
+    "html": "<h1>Account {{account}}</h1><p>{{message}}</p><p>END {{account}}</p>",
+    "css": "@page {size:220pt 160pt; margin:16pt} body {font:10pt Inter;line-height:12pt} h1 {font-size:14pt;margin:0 0 6pt} p {margin:6pt 0}",
+    "records": [
+      {
+        "wrong": "1042"
+      }
+    ],
+    "layout": "fixed"
+  }
+}
